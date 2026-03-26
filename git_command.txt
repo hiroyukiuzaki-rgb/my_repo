@@ -1,0 +1,2 @@
+git init: git初期化
+git add: ステージングエリアに記録

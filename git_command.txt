@@ -1,2 +1,4 @@
 git init: git初期化
 git add: ステージングエリアに記録
+git commit -v:コミット＋差異を表示
+抜けるときは ESC→　:wq
